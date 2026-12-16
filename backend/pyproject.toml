@@ -1,0 +1,29 @@
+[project]
+name = "restaurant-ai"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "argon2-cffi>=25.1.0",
+    "fastapi>=0.168.1",
+    "google-adk>=2.16",
+    "httpx>=0.29.0",
+    "pydantic-settings>=2.16.4",
+    "pyjwt>=2.15.1",
+    "pyyaml>=6.0.4",
+    "sqlalchemy>=2",
+    "structlog>=26.1.0",
+    "uvicorn[standard]>=0.57.0",
+]
+
+[project.optional-dependencies]
+gcp = []
+observability = [
+    "arize-otel>=0.14.2",
+    "openinference-instrumentation-google-adk>=1.1.12",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]

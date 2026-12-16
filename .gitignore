@@ -1,0 +1,13 @@
+.env
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.venv/
+.pytest_cache/
+node_modules/
+frontend/dist/
+backend/evals/reports/*
+!backend/evals/reports/.gitkeep
+*.tsbuildinfo
+.DS_Store
